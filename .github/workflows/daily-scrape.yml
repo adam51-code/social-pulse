@@ -1,6 +1,8 @@
 name: X Social Listening Scrape
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:  # manual trigger only — runs when you click "Trigger refresh"
 
 permissions:
